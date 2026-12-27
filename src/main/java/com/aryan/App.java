@@ -74,6 +74,8 @@ try {
 
 //--------------------------------------------------------------------
 while(true){
+System.out.println("=====================================================================================");
+
 System.out.println("WELCOME THE THE L'CAFFE!!!");
 System.out.println("select options-->");
 System.out.println("1->menu");
@@ -87,7 +89,7 @@ System.out.println("8->update customer");
 System.out.println("9-> Customer list ");
 System.out.println("10->Total payments");
 System.out.println("11->End");
-
+System.out.println("=====================================================================================");
 
 
 Scanner sc =new Scanner(System.in);
